@@ -1,0 +1,56 @@
+[
+  {
+    "id": "prp_room_301",
+    "name": "PRP Room 301",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 15,
+    "gridY": 25,
+    "type": "classroom"
+  },
+  {
+    "id": "prp_room_302",
+    "name": "PRP Room 302",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 25,
+    "gridY": 20,
+    "type": "classroom"
+  },
+  {
+    "id": "prp_lab_303",
+    "name": "PRP Lab 303",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 35,
+    "gridY": 15,
+    "type": "lab"
+  },
+  {
+    "id": "prp_office_304",
+    "name": "PRP Office 304",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 45,
+    "gridY": 20,
+    "type": "office"
+  },
+  {
+    "id": "prp_staircase_west",
+    "name": "West Staircase",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 10,
+    "gridY": 55,
+    "type": "staircase"
+  },
+  {
+    "id": "prp_staircase_east",
+    "name": "East Staircase",
+    "building": "PRP Block",
+    "floor": "Third Floor",
+    "gridX": 60,
+    "gridY": 50,
+    "type": "staircase"
+  }
+]

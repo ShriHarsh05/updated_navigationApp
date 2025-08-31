@@ -11,7 +11,9 @@ class LoginScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Welcome to Classroom Navigator'),
+        backgroundColor: Colors.black,
+        foregroundColor: Colors.white,
+        title: const Text('Pathfinder Indoor Navigator',),
         centerTitle: true,
         elevation: 0, // No shadow for a cleaner look
       ),

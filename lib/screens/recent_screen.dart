@@ -27,7 +27,7 @@ class RecentScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Recent Locations'),
+        title: const Text('Recent Locations'),
         automaticallyImplyLeading: false, // Hides the back button
       ),
       body: Center(
@@ -39,12 +39,12 @@ class RecentScreen extends StatelessWidget {
               size: 80,
               color: Colors.grey[400],
             ), // Placeholder icon
-            SizedBox(height: 16),
-            Text(
+            const SizedBox(height: 16),
+            const Text(
               'No recent searches yet.',
               style: TextStyle(fontSize: 18, color: Colors.grey),
             ),
-            Text(
+            const Text(
               'Your past navigations will appear here.',
               style: TextStyle(fontSize: 14, color: Colors.grey),
               textAlign: TextAlign.center,
